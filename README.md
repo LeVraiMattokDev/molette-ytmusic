@@ -12,9 +12,15 @@ Quand YTMDesktop est ouvert, chaque cran de molette monte ou baisse le volume de
 - [YTMDesktop](https://ytmdesktop.app/) v2
 - Un clavier dont la molette envoie les touches multimédia standard « Volume + » et « Volume - » (c'est le cas de la plupart des claviers)
 
-Aucune installation supplémentaire : l'app est compilée avec le compilateur C# fourni avec Windows (.NET Framework 4).
+Rien d'autre à installer : l'app utilise le .NET Framework 4 déjà présent dans Windows.
 
 ## Installation
+
+Télécharge `MoletteYTMusic.exe` depuis la [dernière Release](https://github.com/LeVraiMattokDev/molette-ytmusic/releases/latest), mets-le où tu veux et lance-le. Au premier lancement, il s'ajoute au démarrage de Windows.
+
+Le programme n'est pas signé : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Clique sur « Informations complémentaires » puis « Exécuter quand même ».
+
+### Compiler soi-même
 
 ```powershell
 git clone https://github.com/LeVraiMattokDev/molette-ytmusic.git
@@ -22,7 +28,7 @@ cd molette-ytmusic
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-Le programme est créé dans `bin\MoletteYTMusic.exe`. Copie-le où tu veux et lance-le. Au premier lancement, il s'ajoute au démarrage de Windows.
+Le programme est créé dans `bin\MoletteYTMusic.exe`.
 
 ## Utilisation
 
